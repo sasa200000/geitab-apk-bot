@@ -1,0 +1,13 @@
+{
+  "name": "geitabapkbot",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Geitab APK Bot — button-only Telegram app-store bot over GitHub repos on Cloudflare Workers (premium apps, wallet, keys, admin panel)",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
